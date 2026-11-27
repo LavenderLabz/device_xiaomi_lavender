@@ -95,6 +95,9 @@ PRODUCT_PACKAGES += \
     libMegviiFacepp-0.5.2 \
     libmmcamera_mg_faceppshim
 
+# Torch Control
+BOARD_HAVE_TORCH := true
+
 ifeq ($(BOARD_HAVE_TORCH),true)
   $(call soong_config_set,libcameraservice,ext_lib,//$(DEVICE_PATH):libcameraservice_extension.xiaomi_sdm660)
 endif
