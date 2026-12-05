@@ -115,8 +115,6 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib/soundfx/libdirac.so': blob_fixup()
         .add_needed('liblog.so'),
-    'system_ext/lib64/libqxrsplitauxservice.qti.so': blob_fixup()
-        .add_needed('libwfdservice_shim.so'),
     'vendor/bin/mm-pp-dpps': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     ('system_ext/lib64/lib-imscamera.so', 'system_ext/lib64/lib-imsvideocodec.so'): blob_fixup()
